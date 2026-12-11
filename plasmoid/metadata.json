@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "net-speed-tray contributors"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "在 KDE Plasma 面板显示实时网络上下行速率，宽度随内容自适应、字号可调。",
+        "Icon": "network-workgroup",
+        "Id": "org.kde.netspeedtray",
+        "License": "GPL-2.0+",
+        "Name": "网速监视",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}

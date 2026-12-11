@@ -1,0 +1,15 @@
+# Build artefacts
+dist/
+build/
+*.deb
+
+# Python caches (legacy tooling)
+__pycache__/
+*.pyc
+
+# Editor/OS noise
+*.swp
+.DS_Store
+
+# Local-only development material (never published)
+.dev/
