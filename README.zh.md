@@ -11,6 +11,7 @@
 - 在 Plasma 面板小部件中实时显示下载/上传速率。
 - 支持一行（`下载↓ … 上传↑ …`）或两行布局。
 - 字号可调，配置对话框内即时预览。
+- 可选在速率右侧显示 CPU 与内存占用（CPU 绿色、内存紫色）；两个独立开关，默认均关闭。
 - “自动边距”模式：宽度随文字自适应，图标增减时自动贴合；也可手动设置左/右/上/下边距。
 - 网卡选择（全部物理网卡或指定网卡）、单位与小数位设置。
 - 鼠标悬停提示显示当前累计总下载/总上传流量。
@@ -23,7 +24,7 @@
 从 [最新发行版](https://github.com/yagh779/net-speed-tray/releases) 下载 `.deb` 后执行：
 
 ```bash
-sudo apt install ./plasma-applet-netspeedtray_0.1.0_all.deb
+sudo apt install ./plasma-applet-netspeedtray_0.1.1_all.deb
 ```
 
 然后在面板上右键 → **添加部件…** → 搜索“网速监视”并拖到面板。
@@ -39,7 +40,7 @@ kpackagetool6 --type Plasma/Applet --install plasmoid
 ## 构建安装包
 
 ```bash
-packaging/build-deb.sh          # -> dist/plasma-applet-netspeedtray_0.1.0_all.deb
+packaging/build-deb.sh          # -> dist/plasma-applet-netspeedtray_0.1.1_all.deb
 ```
 
 生成的 `.deb` 仅包含小部件运行文件。

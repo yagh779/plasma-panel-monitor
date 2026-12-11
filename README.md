@@ -11,6 +11,7 @@ A lightweight network speed monitor for the KDE Plasma panel (Kubuntu / Plasma 6
 - Real-time download/upload rates rendered in a Plasma panel applet.
 - One-line (`下载↓ … 上传↑ …`) or two-line layout.
 - Adjustable font size with live preview from the configuration dialog.
+- Optional CPU and memory usage shown to the right of the rates (CPU green, memory purple); two independent switches, both off by default.
 - "Automatic margins" mode: the widget width hugs its text and adapts as neighbouring icons change; or set left/right/top/bottom padding manually.
 - Interface selector (all physical interfaces, or a specific NIC) and unit/decimals control.
 - Hover tooltip shows the current cumulative download/upload totals.
@@ -23,7 +24,7 @@ A lightweight network speed monitor for the KDE Plasma panel (Kubuntu / Plasma 6
 Download the `.deb` from the [latest release](https://github.com/yagh779/net-speed-tray/releases) and run:
 
 ```bash
-sudo apt install ./plasma-applet-netspeedtray_0.1.0_all.deb
+sudo apt install ./plasma-applet-netspeedtray_0.1.1_all.deb
 ```
 
 Then add the widget: right-click the panel → **Add Widgets…** → search for “Net Speed” / “网速监视” and drag it onto the panel.
@@ -39,7 +40,7 @@ To update an existing installation, use `--upgrade` instead of `--install`.
 ## Build the package
 
 ```bash
-packaging/build-deb.sh          # -> dist/plasma-applet-netspeedtray_0.1.0_all.deb
+packaging/build-deb.sh          # -> dist/plasma-applet-netspeedtray_0.1.1_all.deb
 ```
 
 The generated `.deb` contains only the applet runtime files.

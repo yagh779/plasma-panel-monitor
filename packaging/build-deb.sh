@@ -5,7 +5,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PKG="plasma-applet-netspeedtray"
-VERSION="${1:-0.1.0}"
+VERSION="${1:-0.1.1}"
 ARCH="all"
 OUT="$ROOT/dist"
 STAGE="$OUT/stage/${PKG}_${VERSION}_${ARCH}"
