@@ -24,6 +24,9 @@ KCM.SimpleKCM {
     property alias cfg_paddingBottom: padBottomSpin.value
     property alias cfg_minWidth: minWidthSpin.value
     property alias cfg_autoPadding: autoPadCheck.checked
+    // F36: independent visibility switches for the CPU / memory fragments.
+    property alias cfg_showCpu: showCpuCheck.checked
+    property alias cfg_showMemory: showMemoryCheck.checked
 
     property string cfg_layout: "split"
     property string cfg_unit: "auto"
@@ -263,6 +266,21 @@ KCM.SimpleKCM {
             stepSize: 4
             editable: true
             onValueChanged: page.applyLivePreview("minWidth", value)
+        }
+
+        // F36: two independent switches; both default off (only upload/download).
+        Controls.CheckBox {
+            id: showCpuCheck
+            Kirigami.FormData.label: i18n("系统占用：")
+            text: i18n("显示 CPU 占用")
+            onToggled: page.applyLivePreview("showCpu", checked)
+        }
+
+        Controls.CheckBox {
+            id: showMemoryCheck
+            Kirigami.FormData.label: i18n("")
+            text: i18n("显示内存占用")
+            onToggled: page.applyLivePreview("showMemory", checked)
         }
 
         Controls.Label {

@@ -13,3 +13,6 @@ __pycache__/
 
 # Local-only development material (never published)
 .dev/
+
+# Local dev-only tooling (not published)
+scripts/
