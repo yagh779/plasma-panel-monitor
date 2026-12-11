@@ -22,14 +22,14 @@ jobs:
           if [[ "${GITHUB_REF_NAME}" == v* ]]; then
             VERSION="${GITHUB_REF_NAME#v}"
           else
-            VERSION="0.1.0"
+            VERSION="0.2.0"
           fi
           packaging/build-deb.sh "$VERSION"
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: plasma-applet-netspeedtray-deb
+          name: plasma-applet-plasmapanelmonitor-deb
           path: dist/*.deb
           if-no-files-found: error
 

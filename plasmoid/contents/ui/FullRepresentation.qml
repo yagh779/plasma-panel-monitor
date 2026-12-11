@@ -108,7 +108,7 @@ Item {
         spacing: Kirigami.Units.largeSpacing
 
         PlasmaComponents3.Label {
-            text: i18n("网速监视")
+            text: i18n("面板监控")
             font.bold: true
             font.pixelSize: Math.round(root.baseFontSize * 1.1)
         }

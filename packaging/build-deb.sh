@@ -4,13 +4,13 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-PKG="plasma-applet-netspeedtray"
-VERSION="${1:-0.1.1}"
+PKG="plasma-applet-plasmapanelmonitor"
+VERSION="${1:-0.2.0}"
 ARCH="all"
 OUT="$ROOT/dist"
 STAGE="$OUT/stage/${PKG}_${VERSION}_${ARCH}"
 
-APPDIR="$STAGE/usr/share/plasma/plasmoids/org.kde.netspeedtray"
+APPDIR="$STAGE/usr/share/plasma/plasmoids/org.kde.plasmapanelmonitor"
 
 rm -rf "$STAGE"
 mkdir -p "$STAGE/DEBIAN" "$APPDIR"
@@ -29,8 +29,8 @@ Priority: optional
 Architecture: $ARCH
 Depends: plasmashell | plasma-workspace
 Maintainer: yagh779 <yagh779@users.noreply.github.com>
-Homepage: https://github.com/yagh779/net-speed-tray
-Description: Net speed monitor applet for KDE Plasma
+Homepage: https://github.com/yagh779/plasma-panel-monitor
+Description: Panel monitor applet for KDE Plasma (network speed + optional CPU/memory)
  A small Plasma panel applet that shows real-time download/upload rates with a
  configurable font size, one-line/two-line layout and adaptive margins.
 EOF

@@ -3,16 +3,16 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "net-speed-tray contributors"
+                "Name": "plasma-panel-monitor contributors"
             }
         ],
         "Category": "System Information",
-        "Description": "在 KDE Plasma 面板显示实时网络上下行速率，宽度随内容自适应、字号可调。",
+        "Description": "在 KDE Plasma 面板显示实时网络上下行速率与可选 CPU/内存占用，宽度随内容自适应、字号可调。",
         "Icon": "network-workgroup",
-        "Id": "org.kde.netspeedtray",
+        "Id": "org.kde.plasmapanelmonitor",
         "License": "GPL-2.0+",
-        "Name": "网速监视",
-        "Version": "0.1.1"
+        "Name": "面板监控",
+        "Version": "0.2.0"
     },
     "X-Plasma-API-Minimum-Version": "6.0",
     "X-Plasma-MainScript": "ui/main.qml"

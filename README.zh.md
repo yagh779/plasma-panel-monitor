@@ -1,8 +1,8 @@
-# net-speed-tray（网速监视）
+# plasma-panel-monitor（面板监控）
 
 [English](README.md) | 简体中文
 
-一款运行在 KDE Plasma 面板（Kubuntu / Plasma 6）上的轻量网速监视小部件，直接在任务栏显示实时下载/上传速率，支持字号调节、一行/两行布局与自适应边距。
+一款运行在 KDE Plasma 面板（Kubuntu / Plasma 6）上的轻量面板监控小部件，直接在任务栏显示实时下载/上传速率，支持字号调节、一行/两行布局与自适应边距。
 
 ![截图](images/screenshot.png)
 
@@ -21,13 +21,13 @@
 
 ### 预编译安装包（推荐）
 
-从 [最新发行版](https://github.com/yagh779/net-speed-tray/releases) 下载 `.deb` 后执行：
+从 [最新发行版](https://github.com/yagh779/plasma-panel-monitor/releases) 下载 `.deb` 后执行：
 
 ```bash
-sudo apt install ./plasma-applet-netspeedtray_0.1.1_all.deb
+sudo apt install ./plasma-applet-plasmapanelmonitor_0.2.0_all.deb
 ```
 
-然后在面板上右键 → **添加部件…** → 搜索“网速监视”并拖到面板。
+然后在面板上右键 → **添加部件…** → 搜索“面板监控”并拖到面板。
 
 ### 从源码安装
 
@@ -40,7 +40,7 @@ kpackagetool6 --type Plasma/Applet --install plasmoid
 ## 构建安装包
 
 ```bash
-packaging/build-deb.sh          # -> dist/plasma-applet-netspeedtray_0.1.1_all.deb
+packaging/build-deb.sh          # -> dist/plasma-applet-plasmapanelmonitor_0.2.0_all.deb
 ```
 
 生成的 `.deb` 仅包含小部件运行文件。

@@ -1,4 +1,4 @@
-# net-speed-tray
+# plasma-panel-monitor
 
 English | [简体中文](README.zh.md)
 
@@ -21,13 +21,13 @@ A lightweight network speed monitor for the KDE Plasma panel (Kubuntu / Plasma 6
 
 ### Prebuilt package (recommended)
 
-Download the `.deb` from the [latest release](https://github.com/yagh779/net-speed-tray/releases) and run:
+Download the `.deb` from the [latest release](https://github.com/yagh779/plasma-panel-monitor/releases) and run:
 
 ```bash
-sudo apt install ./plasma-applet-netspeedtray_0.1.1_all.deb
+sudo apt install ./plasma-applet-plasmapanelmonitor_0.2.0_all.deb
 ```
 
-Then add the widget: right-click the panel → **Add Widgets…** → search for “Net Speed” / “网速监视” and drag it onto the panel.
+Then add the widget: right-click the panel → **Add Widgets…** → search for “Panel Monitor” and drag it onto the panel.
 
 ### From source
 
@@ -40,7 +40,7 @@ To update an existing installation, use `--upgrade` instead of `--install`.
 ## Build the package
 
 ```bash
-packaging/build-deb.sh          # -> dist/plasma-applet-netspeedtray_0.1.1_all.deb
+packaging/build-deb.sh          # -> dist/plasma-applet-plasmapanelmonitor_0.2.0_all.deb
 ```
 
 The generated `.deb` contains only the applet runtime files.
