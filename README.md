@@ -57,6 +57,19 @@ images/              screenshots
 .github/workflows/   CI that builds and publishes the .deb on release
 ```
 
+## Migrating from net-speed-tray
+
+The project was renamed to **plasma-panel-monitor** in v0.2.0 (KPlugin Id
+`org.kde.netspeedtray` → `org.kde.plasmapanelmonitor`). Existing panel entries
+that point at the old id are **not** migrated automatically:
+
+```bash
+kpackagetool6 --type Plasma/Applet --remove org.kde.netspeedtray
+sudo apt install ./plasma-applet-plasmapanelmonitor_0.2.0_all.deb
+```
+
+Then re-add the "Panel Monitor" widget to the panel.
+
 ## License
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).

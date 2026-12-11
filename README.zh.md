@@ -56,6 +56,18 @@ images/              截图
 .github/workflows/   发布时构建并上传 .deb 的 CI
 ```
 
+## 从 net-speed-tray 迁移
+
+v0.2.0 起项目更名为 **plasma-panel-monitor**（KPlugin Id `org.kde.netspeedtray` → `org.kde.plasmapanelmonitor`）。
+面板中指向旧 Id 的条目**不会**自动迁移：
+
+```bash
+kpackagetool6 --type Plasma/Applet --remove org.kde.netspeedtray
+sudo apt install ./plasma-applet-plasmapanelmonitor_0.2.0_all.deb
+```
+
+然后重新把“面板监控”小部件添加到面板。
+
 ## 许可证
 
 GPL-2.0-or-later，详见 [LICENSE](LICENSE)。
